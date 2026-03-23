@@ -50,7 +50,8 @@ table td.miss { background: #D1C4E9; }      table tr:hover td.miss { background:
         </tr>
     </thead>
     <tbody>
-        {% for key in results[attribute(results|keys, 0)]|keys if key is not same as('package') and key is not same as('repository') %}
+        {% for key in results[attribute(results|keys, 0)]|keys %}
+        {% if key is not same as('package') and key is not same as('repository') %}
         <tr class="{% if key is numeric %}separator{% endif %}">
             <td title="{{ key|description }}" class="info">{% if key is not numeric %}{{ key }}{% endif %}</td>
             {% for vendor, result in results %}
@@ -69,6 +70,7 @@ table td.miss { background: #D1C4E9; }      table tr:hover td.miss { background:
                 {% endif %}
             {% endfor %}
         </tr>
+        {% endif %}
         {% endfor %}
     </tbody>
     <tfoot>

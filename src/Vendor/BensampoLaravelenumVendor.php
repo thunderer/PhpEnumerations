@@ -6,6 +6,7 @@ use BenSampo\Enum\Enum;
 use Thunder\PhpEnumerations\Exception\NotImplementedException;
 use Thunder\PhpEnumerations\Exception\UnsupportedException;
 
+#[\AllowDynamicProperties]
 final class BensampoFirstEnum extends Enum
 {
     public const VALID_A = 'valid-a';

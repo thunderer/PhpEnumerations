@@ -13,7 +13,7 @@
         "webmozart/assert": "^1.10",
         "guzzlehttp/guzzle": "^6.5",
         "ocramius/package-versions": "^1.11",
-        "twig/twig": "^2.14",
+        "twig/twig": "^3.24",
 
         "thunderer/platenum": "^0.4",
         "bensampo/laravel-enum": "^6",

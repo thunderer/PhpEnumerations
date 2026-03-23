@@ -99,9 +99,9 @@ final class Utility
         return [
             new InfoPackagistCheck(),
             new InfoPackagistDownloadsCheck(),
-            new InfoGithubUpdateCheck(getenv('GITHUB_HANDLE'), getenv('GITHUB_TOKEN')),
+            new InfoGithubUpdateCheck((string)getenv('GITHUB_HANDLE'), (string)getenv('GITHUB_TOKEN')),
             new InfoGithubCheck(),
-            new InfoGithubStarsCheck(getenv('GITHUB_HANDLE'), getenv('GITHUB_TOKEN')),
+            new InfoGithubStarsCheck((string)getenv('GITHUB_HANDLE'), (string)getenv('GITHUB_TOKEN')),
             new InfoVersionCheck(),
             new InfoSourcesCheck(),
             new SeparatorCheck(),
